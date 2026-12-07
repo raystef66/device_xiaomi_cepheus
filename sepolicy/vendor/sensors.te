@@ -1,5 +1,10 @@
 r_dir_file(vendor_sensors, vendor_sysfs_graphics)
 
+# sscrpcd opens /sys/class/backlight/panel0-backlight/brightness for the
+# sensor DSP. The path runs through the mdss_mdp node, which genfs_contexts
+# labels sysfs_msm_subsys.
+allow vendor_sensors sysfs_msm_subsys:dir { getattr search };
+
 userdebug_or_eng(`
   diag_use(vendor_sensors)
 ');
