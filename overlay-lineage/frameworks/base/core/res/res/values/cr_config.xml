@@ -21,8 +21,13 @@
      for different hardware and product builds.  Do not translate. -->
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- Whether devices suports in-display fingerprint when screen is off -->
-    <bool name="config_supportScreenOffUdfps">true</bool>
+    <!-- Screen-off fingerprint unlock (Android 16 keys, replace
+         config_supportScreenOffUdfps from crDroid 11) -->
+    <bool name="config_screen_off_udfps_enabled">true</bool>
+    <bool name="config_screen_off_udfps_default_on">false</bool>
+    <!-- Doze sensor that reports a finger on the sensor while the screen is
+         off, provided by sensors.cepheus_udfps -->
+    <string name="config_dozeUdfpsLongPressSensorType" translatable="false">org.lineageos.sensor.udfps</string>
 
     <!-- Pocket Lock -->
     <bool name="config_pocketModeSupported">false</bool>
