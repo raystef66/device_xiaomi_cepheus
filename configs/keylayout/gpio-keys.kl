@@ -30,4 +30,6 @@ key 114   VOLUME_DOWN
 key 102   HOME
 key 528   FOCUS
 key 766   CAMERA
-key 689   AI
+# Xiaomi AI key (KEY_AI, scan code 689). Short and long press are set in
+# Settings > Buttons > Assistant key.
+key 689   ASSIST

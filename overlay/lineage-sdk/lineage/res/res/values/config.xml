@@ -55,4 +55,11 @@
         <item>org.lineageos.aperture.dev</item>
     </string-array>
 
+    <!-- Hardware keys present on the device: volume rocker (64) and the AI
+         key on the left side, mapped to ASSIST (8). -->
+    <integer name="config_deviceHardwareKeys">72</integer>
+
+    <!-- Keys that can wake the device. The AI key is a wakeup GPIO in the
+         kernel; waking on it is still off until enabled in Settings. -->
+    <integer name="config_deviceHardwareWakeKeys">72</integer>
  </resources>
