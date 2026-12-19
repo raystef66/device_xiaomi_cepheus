@@ -60,7 +60,6 @@ TARGET_NO_BOOTLOADER := true
 # Camera
 $(call soong_config_set,camera,override_format_from_reserved,true)
 TARGET_CAMERA_SERVICE_EXT_LIB := //$(DEVICE_PATH):libcameraservice_extension.cepheus
-:
 
 # Compression
 PRODUCT_FS_COMPRESSION := 1
