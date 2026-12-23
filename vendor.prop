@@ -221,6 +221,9 @@ persist.vendor.ims.disableDebugLogs=1
 persist.vendor.ims.disableIMSLogs=1
 persist.vendor.ims.disableQXDMLogs=1
 
+# Keystore
+ro.keystore.boot_level_key.strategy=TRUSTED_ENVIRONMENT:MAX_USES_PER_BOOT
+
 # Memory
 ro.vendor.qti.va_aosp.support=1
 ro.vendor.qti.va_odm.support=1
