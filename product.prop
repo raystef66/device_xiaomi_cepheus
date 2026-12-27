@@ -35,6 +35,7 @@ ro.telephony.block_binder_thread_on_incoming_calls=false
 
 # LMKD
 ro.lmk.low_ram=false
+ro.lmk.swap_free_low_percentage=5
 
 # Media
 media.aac_51_output_enabled=true
