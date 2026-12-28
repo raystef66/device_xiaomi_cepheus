@@ -35,6 +35,9 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    # do not start the PPS timer again after the charger is unplugged
+    'vendor/bin/hvdcp_opti': blob_fixup()
+        .sig_replace('00 01 3F D6 0E 00 00 14', '00 01 3F D6 12 00 00 14'),
     'vendor/lib64/libwvhidl.so': blob_fixup()
         .replace_needed('libcrypto.so', 'libcrypto-v34.so')
         .add_needed('libcrypto_shim.so'),
